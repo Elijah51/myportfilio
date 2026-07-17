@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elijah Simon</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <nav>
+  <div><strong>My Portfolio</strong></div>
+  <div>
+    <a href="#home" title="home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>Hi,</h1><br>
+  <h2><span class="small">My name is</span> Elijah Simon</h2>
+   <img src="./images/1778508135908.PNG" alt="">
+  <p>I`m a Frontend web developer from Nigeria with clean UI and smooth user experiences.</p>
+ 
+  <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+  
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Frontend web developer passionate about creating modern interfaces and scalable web applications.
+    I specialize in HTML, CSS and JavaScript.
+  </p><br>
+  <h3>I'M ALSO GOOD AT THIS:</h3><br>
+  <div class="good">
+    <a href="">Web development</a>
+    <a href="">Python Data Analysis</a>
+    <a href="">Video Editing</a>
+    <a href="">Graphics Design</a>
+    <a href="">Microsoft Offices</a>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2><br/>
+
+  <div class="projects">
+    <div class="card">
+      <h3>E-Commerce App</h3>
+      <p>Modern online store with cart, checkout and payment UI.</p>
+    </div>
+
+    <div class="card">
+      <h3>Dashboard UI</h3>
+      <p>Analytics dashboard with charts and real-time data layout.</p>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>Clean developer portfolio with animations and dark theme.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Me</h2><br/>
+
+  <!-- <input type="text" placeholder="Your Name" />
+  <input type="email" placeholder="Your Email" />
+  <textarea rows="5" placeholder="Your Message"></textarea>
+
+  <button class="btn">Send Message</button> -->
+</section>
+
+<div class="container">
+
+    <!-- LEFT -->
+    <div class="left-side">
+
+      <div class="back-top">
+        <a href="home.html"><span>></span>
+        back to top</a>
+      </div>
+
+      <div class="text-content">
+        Don't hesitate to reach out with any questions or ideas.
+        I'm here to listen, offer insights, and have enriching discussions.
+        Your message could spark something wonderful—let's start a dialogue!
+      </div>
+
+      <div class="socials">
+        <a href="#">f</a>
+        <a href="#">in</a>
+        <a href="#">𝕏</a>
+        <a href="#">◎</a>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right-side">
+
+      <form id="contactForm">
+
+        <div class="input-box">
+          <input type="text" placeholder="Name" required>
+        </div>
+
+        <div class="input-box">
+          <input type="email" placeholder="E-mail address" required>
+        </div>
+
+        <div class="input-box">
+          <input type="text" placeholder="Subject" required>
+        </div>
+
+        <div class="input-box">
+          <textarea placeholder="Message" required></textarea>
+        </div>
+
+        <div class="checkbox-area">
+          <input type="checkbox" id="agree" required>
+
+          <p>
+            I agree to the use of cookies and the processing of my entered data as described in the
+            <a href="#">Cookie Policy</a>
+            and
+            <a href="#">Privacy Policy</a>.
+          </p>
+        </div>
+
+        <div class="btn-area">
+          <button type="submit">
+            Send >
+          </button>
+        </div>
+
+        <div class="captcha-text">
+          This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+  
+<footer>
+  © 2026 Elijah Simon`s Portfolio. All rights reserved.
+</footer>
+
+<script>
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+}
+
+// simple fade-in animation
+const cards = document.querySelectorAll(".card");
+
+window.addEventListener("scroll", () => {
+  cards.forEach(card => {
+    const rect = card.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 100) {
+      card.style.opacity = 1;
+      card.style.transform = "translateY(0)";
+      card.style.transition = "0.5s";
+    }
+  });
+});
+
+//form
+const form = document.getElementById("contactForm");
+
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+
+      alert("Message sent successfully!");
+      form.reset();
+    });
+</script>
+
+<?php include `home.php`;?> 
+</body>
+</html>
